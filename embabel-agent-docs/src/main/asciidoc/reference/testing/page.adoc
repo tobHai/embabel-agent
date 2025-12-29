@@ -243,7 +243,7 @@ This can ensure:
 - LLM prompts and hyperparameters are correctly configured
 
 Embabel integration testing is built on top of https://docs.spring.io/spring-framework/reference/testing/integration.html[Spring's excellent integration testing support], thus allowing you to work with real databases if you wish.
-Spring's https://docs.spring.io/spring-boot/reference/testing/testcontainers.html[integration with Testcontainers] is particularly userul.
+Spring's https://docs.spring.io/spring-boot/reference/testing/testcontainers.html[integration with Testcontainers] is particularly useful.
 
 ===== Using EmbabelMockitoIntegrationTest
 
